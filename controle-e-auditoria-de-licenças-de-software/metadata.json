@@ -1,0 +1,6 @@
+{
+  "name": "Controle e Auditoria de Licenças de Software",
+  "description": "Sistema para análise, conciliação e gestão de licenças adquiridas de softwares com vinculação a computadores do OCS Inventory.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
